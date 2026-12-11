@@ -1,0 +1,6 @@
+Condition,Matched Fish,Species Acc (%),Length MAE (cm),Length MAPE (%)
+Clean (Baseline),96,80.21,1.49,9.07
+Low Light,100,76.0,1.6,9.65
+Harsh Glare,89,75.28,1.33,7.24
+Motion Blur,112,83.93,1.56,9.33
+Partial Occlusion,82,76.83,1.76,9.94
